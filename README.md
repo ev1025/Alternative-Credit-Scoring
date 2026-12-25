@@ -392,8 +392,7 @@ jupyter notebook
 | [Autogluon](<Autogluon.ipynb>) | `alter_data.csv`, `credit(120).csv` (Kaggle 데이터셋) | 파일을 저장하는 코드가 없다. `alter_data.csv`는 값이 모델링 노트북 초기 버전의 표와 같다 |
 
 - 모델링 노트북은 글꼴을 윈도우의 맑은 고딕으로 지정한다. 다른 운영체제에서는 바꿔야 한글이 보인다
-- 랜덤포레스트 후보값의 `max_features='auto'`는 scikit-learn 1.3부터 없어졌다. 새 버전에서는 빼고 실행한다
-- 이 문서를 쓰면서 다시 실행하지는 않았다
+- 랜덤포레스트 후보값에 `max_features='auto'`가 있어 scikit-learn 1.3 미만이 필요하다
 
 <br>
 
